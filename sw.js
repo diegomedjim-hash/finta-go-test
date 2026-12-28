@@ -1,6 +1,6 @@
 // Plantilla: vite.config.ts rellena la versión y la lista de archivos al compilar.
-const CACHE = 'finta-go-f11228788b3c'
-const FILES = ["./","circuito.jpg","icon-512.png","icon.svg","manifest.webmanifest","assets/index-Dkgcqu9Q.js","assets/barlow-condensed-latin-600-normal-_W4WZ2RR.woff2","assets/barlow-condensed-latin-700-normal-BiX1y-Li.woff2","assets/index-BajOM2pc.css"]
+const CACHE = 'finta-go-158fd97a30ef'
+const FILES = ["./","icon-512.png","icon.svg","manifest.webmanifest","assets/index-ClxRbs42.js","assets/barlow-condensed-latin-600-normal-_W4WZ2RR.woff2","assets/barlow-condensed-latin-700-normal-BiX1y-Li.woff2","assets/index-CZewUGPo.css"]
 
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(FILES.map((f) => new Request(f, { cache: 'reload' })))))
