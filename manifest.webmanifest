@@ -3,7 +3,7 @@
   "short_name": "Finta Go",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#f1eff7",
-  "theme_color": "#140f2d",
+  "background_color": "#f8f2e8",
+  "theme_color": "#2a0a0e",
   "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }, { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }]
 }

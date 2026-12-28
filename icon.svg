@@ -1,1 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="10" fill="#140f2d"/><path d="M14 50 30 14h22l-4 9H35l-3 7h12l-4 9H28l-5 11z" fill="#e4ff3a"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <circle cx="100" cy="100" r="98" fill="#6e0f1c"/>
+  <circle cx="100" cy="100" r="93" fill="none" stroke="#f3c34f" stroke-width="4"/>
+  <circle cx="100" cy="100" r="62" fill="#4a0a13" stroke="#f3c34f" stroke-width="2.5"/>
+  <defs><path id="top" d="M30.5 100a69.5 69.5 0 0 1 139 0"/><path id="bottom" d="M15.5 100a84.5 84.5 0 0 0 169 0"/></defs>
+  <g fill="#f3c34f" font-family="'Barlow Condensed','Arial Narrow',Arial,sans-serif" font-weight="700" font-size="24" text-anchor="middle">
+    <text><textPath href="#top" startOffset="50%" textLength="92">FINTA</textPath></text>
+    <text><textPath href="#bottom" startOffset="50%" textLength="150">BALLERS</textPath></text>
+  </g>
+  <g fill="none" stroke="#f3c34f" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="112" cy="62" r="9.5" fill="#f3c34f" stroke="none"/>
+    <path d="M106 80 96 107" stroke-width="16"/>
+    <path d="M105 80 86 84 76 97M108 81l14 11 14-6" stroke-width="7"/>
+    <path d="M98 109l17 13-4 24M94 109l-9 19-20 9" stroke-width="9.5"/>
+    <circle cx="131" cy="141" r="8.5" fill="#f3c34f" stroke="none"/>
+  </g>
+</svg>
